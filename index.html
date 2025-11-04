@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <!-- 
+    Midterm Exam - Basic Web Programming - Advanced Version
+    Name: Rafa Septania Eka Putri
+    Student ID: A12.2024.07254
+    Major: Information Systems
+  -->
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rafa Septania - Profil UDINUS Student</title>
+  
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.min.css">
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Animated Background -->
+  <div class="bg-animation">
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+    <div class="shape shape-3"></div>
+    <div class="shape shape-4"></div>
+  </div>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- HEADER dengan glassmorphism effect -->
+  <header class="header-glass">
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <a class="navbar-brand" href="#">
+          <div class="brand-logo">
+            <span class="logo-icon">R</span>
+            <span class="brand-text">Rafa Septania</span>
+          </div>
+        </a>
+        
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto align-items-center">
+            <li class="nav-item">
+              <a class="nav-link" href="#home" data-section="home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about" data-section="about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#education" data-section="education">Education</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#skills" data-section="skills">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact" data-section="contact">Contact</a>
+            </li>
+            <li class="nav-item">
+              <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+                <i class="bi bi-moon-stars-fill"></i>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- MAIN Content -->
+  <main>
+    <!-- HOME / HERO SECTION dengan parallax -->
+    <section id="home" class="hero-section">
+      <div class="hero-content">
+        <div class="container">
+          <div class="row align-items-center g-4">
+            <!-- Kolom 1: Profile Image dengan animated border -->
+            <div class="col-12 col-md-5 col-lg-4">
+              <div class="profile-wrapper" data-aos="fade-right">
+                <div class="profile-image-container">
+                  <div class="profile-border-animation"></div>
+                  <img 
+                    src="img/taniaa.jpg" 
+                    alt="Rafa Septania Eka Putri" 
+                    class="profile-image"
+                  />
+                  <div class="profile-overlay">
+                    <div class="social-links-overlay">
+                      <a href="https://id.linkedin.com/in/rafa-septania-eka-putri-178485357" target="_blank" class="social-icon">
+                        <i class="bi bi-linkedin"></i>
+                      </a>
+                      <a href="https://github.com/snnieee" target="_blank" class="social-icon">
+                        <i class="bi bi-github"></i>
+                      </a>
+                      <a href="mailto:1122407254@mhs.dinus.ac.id" class="social-icon">
+                        <i class="bi bi-envelope-fill"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Kolom 2: Hero Text dengan typing effect -->
+            <div class="col-12 col-md-7 col-lg-8">
+              <div class="hero-text" data-aos="fade-left">
+                <div class="hero-badge">
+                  <span class="badge-pulse"></span>
+                  <span>UDINUS Student</span>
+                </div>
+                
+                <h1 class="hero-title">
+                  Hi, I'm <span class="gradient-text">Rafa Septania</span>
+                </h1>
+                
+                <div class="typing-container">
+                  <span class="typing-text" id="typingText"></span>
+                  <span class="typing-cursor">|</span>
+                </div>
+                
+                <p class="hero-description">
+                  Mahasiswa Information Systems di Universitas Dian Nuswantoro dengan passion 
+                  dalam data analysis, web development, and information technology. 
+                  Focused on data-driven solutions and technological innovation.
+                </p>
+                
+                <div class="hero-stats">
+                  <div class="stat-item">
+                    <div class="stat-icon">
+                      <i class="bi bi-mortarboard-fill"></i>
+                    </div>
+                    <div class="stat-content">
+                      <div class="stat-number" data-count="1">0</div>
+                      <div class="stat-label">Years of Study</div>
+                    </div>
+                  </div>
+                  <div class="stat-item">
+                    <div class="stat-icon">
+                      <i class="bi bi-code-slash"></i>
+                    </div>
+                    <div class="stat-content">
+                      <div class="stat-number" data-count="5">0</div>
+                      <div class="stat-label">Tech Skills</div>
+                    </div>
+                  </div>
+                  <div class="stat-item">
+                    <div class="stat-icon">
+                      <i class="bi bi-trophy-fill"></i>
+                    </div>
+                    <div class="stat-content">
+                      <div class="stat-number" data-count="3">0</div>
+                      <div class="stat-label">Projects</div>
+                    </div>
+                  </div>
+                </div>
+                
+                <div class="hero-buttons">
+                  <!-- TOMBOL SOAL 4 dengan special effect -->
+                  <button id="showMessageBtn" class="btn-primary-custom">
+                    <span class="btn-text">
+                      <i class="bi bi-chat-heart-fill"></i>
+                      Show Message
+                    </span>
+                    <span class="btn-shimmer"></span>
+                  </button>
+                  
+                  <a href="#contact" class="btn-secondary-custom">
+                    <span>Contact Me</span>
+                    <i class="bi bi-arrow-right"></i>
+                  </a>
+                  
+                  <a href="#about" class="btn-outline-custom">
+                    <span>Learn More</span>
+                    <i class="bi bi-chevron-down"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Scroll Indicator -->
+      <div class="scroll-indicator">
+        <div class="scroll-mouse">
+          <div class="scroll-wheel"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT / BIODATA SECTION dengan cards glassmorphism -->
+    <section id="about" class="section-padding">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag">Get to know me</span>
+          <h2 class="section-title">
+            About <span class="gradient-text">Me</span>
+          </h2>
+          <p class="section-subtitle">Complete information about me</p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Personal Info Card -->
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="glass-card h-100">
+              <div class="card-header-custom">
+                <div class="card-icon">
+                  <i class="bi bi-person-badge-fill"></i>
+                </div>
+                <h3>Personal Information</h3>
+              </div>
+              <div class="card-body-custom">
+                <div class="info-list">
+                  <div class="info-item">
+                    <div class="info-label">
+                      <i class="bi bi-person-fill"></i>
+                      <span>Full Name</span>
+                    </div>
+                    <div class="info-value">Rafa Septania Eka Putri</div>
+                  </div>
+                  
+                  <div class="info-item">
+                    <div class="info-label">
+                      <i class="bi bi-hash"></i>
+                      <span>NIM</span>
+                    </div>
+                    <div class="info-value">A12.2024.07254</div>
+                  </div>
+                  
+                  <div class="info-item">
+                    <div class="info-label">
+                      <i class="bi bi-mortarboard-fill"></i>
+                      <span>Study Program</span>
+                    </div>
+                    <div class="info-value">Information Systems</div>
+                  </div>
+                  
+                  <div class="info-item">
+                    <div class="info-label">
+                      <i class="bi bi-calendar-event"></i>
+                      <span>Class of</span>
+                    </div>
+                    <div class="info-value">2024</div>
+                  </div>
+                  
+                  <div class="info-item">
+                    <div class="info-label">
+                      <i class="bi bi-geo-alt-fill"></i>
+                      <span>Residence</span>
+                    </div>
+                    <div class="info-value">Bekasi, Jawa Barat</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Info Card -->
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="glass-card h-100">
+              <div class="card-header-custom">
+                <div class="card-icon">
+                  <i class="bi bi-telephone-fill"></i>
+                </div>
+                <h3>Contact & Social Media</h3>
+              </div>
+              <div class="card-body-custom">
+                <div class="contact-list">
+                  <a href="mailto:1122407254@mhs.dinus.ac.id" class="contact-item">
+                    <div class="contact-icon email">
+                      <i class="bi bi-envelope-fill"></i>
+                    </div>
+                    <div class="contact-content">
+                      <div class="contact-label">Email</div>
+                      <div class="contact-value">1122407254@mhs.dinus.ac.id</div>
+                    </div>
+                    <i class="bi bi-arrow-right contact-arrow"></i>
+                  </a>
+                  
+                  <a href="tel:081319092522" class="contact-item">
+                    <div class="contact-icon phone">
+                      <i class="bi bi-telephone-fill"></i>
+                    </div>
+                    <div class="contact-content">
+                      <div class="contact-label">Phone</div>
+                      <div class="contact-value">0813-1909-2522</div>
+                    </div>
+                    <i class="bi bi-arrow-right contact-arrow"></i>
+                  </a>
+                  
+                  <a href="https://id.linkedin.com/in/rafa-septania-eka-putri-178485357" target="_blank" class="contact-item">
+                    <div class="contact-icon linkedin">
+                      <i class="bi bi-linkedin"></i>
+                    </div>
+                    <div class="contact-content">
+                      <div class="contact-label">LinkedIn</div>
+                      <div class="contact-value">Rafa Septania Eka Putri</div>
+                    </div>
+                    <i class="bi bi-arrow-right contact-arrow"></i>
+                  </a>
+                  
+                  <a href="https://github.com/snnieee" target="_blank" class="contact-item">
+                    <div class="contact-icon github">
+                      <i class="bi bi-github"></i>
+                    </div>
+                    <div class="contact-content">
+                      <div class="contact-label">GitHub</div>
+                      <div class="contact-value">@snnieee</div>
+                    </div>
+                    <i class="bi bi-arrow-right contact-arrow"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION SECTION dengan timeline -->
+    <section id="education" class="section-padding bg-alternate">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag">My Journey</span>
+          <h2 class="section-title">
+            Educational <span class="gradient-text">Background</span>
+          </h2>
+          <p class="section-subtitle">My educational journey</p>
+        </div>
+
+        <div class="timeline-container">
+          <!-- Timeline Item 1 -->
+          <div class="timeline-item" data-aos="fade-right">
+            <div class="timeline-content">
+              <div class="timeline-badge current">
+                <i class="bi bi-mortarboard-fill"></i>
+              </div>
+              <div class="glass-card">
+                <div class="card-body-custom">
+                  <div class="timeline-header">
+                    <h3>Universitas Dian Nuswantoro</h3>
+                    <span class="badge badge-success">Active</span>
+                  </div>
+                  <div class="timeline-meta">
+                    <span><i class="bi bi-calendar3"></i> 2024 - Present</span>
+                    <span><i class="bi bi-bookmark-fill"></i> Information Systems</span>
+                  </div>
+                  <p class="timeline-description">
+                    Currently pursuing bachelor degree in Information Systems with focus on 
+                    data analysis, web development, and information technology.
+                  </p>
+                  <div class="timeline-tags">
+                    <span class="tag">Data Analysis</span>
+                    <span class="tag">Web Development</span>
+                    <span class="tag">Database</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timeline Item 2 -->
+          <div class="timeline-item" data-aos="fade-left">
+            <div class="timeline-content">
+              <div class="timeline-badge completed">
+                <i class="bi bi-award-fill"></i>
+              </div>
+              <div class="glass-card">
+                <div class="card-body-custom">
+                  <div class="timeline-header">
+                    <h3>SMA Negeri 2 Setu Bekasi</h3>
+                    <span class="badge badge-info">Graduated</span>
+                  </div>
+                  <div class="timeline-meta">
+                    <span><i class="bi bi-calendar3"></i> 2021 - 2024</span>
+                    <span><i class="bi bi-bookmark-fill"></i> MIPA</span>
+                  </div>
+                  <p class="timeline-description">
+                    Graduated with focus on Mathematics and Natural Sciences, 
+                    building strong foundation in analytical thinking and problem solving.
+                  </p>
+                  <div class="timeline-tags">
+                    <span class="tag">Mathematics</span>
+                    <span class="tag">Science</span>
+                    <span class="tag">Logic</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION dengan animated progress -->
+    <section id="skills" class="section-padding">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag">What I Do</span>
+          <h2 class="section-title">
+            My <span class="gradient-text">Skills</span>
+          </h2>
+          <p class="section-subtitle">Technical and soft skills</p>
+        </div>
+
+        <!-- Technical Skills -->
+        <div class="skills-grid">
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="glass-card">
+              <div class="card-header-custom">
+                <div class="card-icon">
+                  <i class="bi bi-code-square"></i>
+                </div>
+                <h3>Technical Skills</h3>
+              </div>
+              <div class="card-body-custom">
+                <!-- Skill Item 1 -->
+                <div class="skill-item">
+                  <div class="skill-header">
+                    <div class="skill-info">
+                      <i class="bi bi-graph-up-arrow skill-icon"></i>
+                      <span class="skill-name">Data Analysis</span>
+                    </div>
+                    <span class="skill-percentage">85%</span>
+                  </div>
+                  <div class="skill-bar">
+                    <div class="skill-progress" data-progress="85">
+                      <div class="skill-glow"></div>
+                    </div>
+                  </div>
+                  <div class="skill-tools">
+                    <span class="tool-badge">Python</span>
+                    <span class="tool-badge">Pandas</span>
+                    <span class="tool-badge">Excel</span>
+                    <span class="tool-badge">Power BI</span>
+                  </div>
+                </div>
+
+                <!-- Skill Item 2 -->
+                <div class="skill-item">
+                  <div class="skill-header">
+                    <div class="skill-info">
+                      <i class="bi bi-code-slash skill-icon"></i>
+                      <span class="skill-name">Web Development</span>
+                    </div>
+                    <span class="skill-percentage">80%</span>
+                  </div>
+                  <div class="skill-bar">
+                    <div class="skill-progress" data-progress="80">
+                      <div class="skill-glow"></div>
+                    </div>
+                  </div>
+                  <div class="skill-tools">
+                    <span class="tool-badge">HTML5</span>
+                    <span class="tool-badge">CSS3</span>
+                    <span class="tool-badge">JavaScript</span>
+                    <span class="tool-badge">Bootstrap</span>
+                  </div>
+                </div>
+
+                <!-- Skill Item 3 -->
+                <div class="skill-item">
+                  <div class="skill-header">
+                    <div class="skill-info">
+                      <i class="bi bi-database-fill skill-icon"></i>
+                      <span class="skill-name">Database Management</span>
+                    </div>
+                    <span class="skill-percentage">75%</span>
+                  </div>
+                  <div class="skill-bar">
+                    <div class="skill-progress" data-progress="75">
+                      <div class="skill-glow"></div>
+                    </div>
+                  </div>
+                  <div class="skill-tools">
+                    <span class="tool-badge">MySQL</span>
+                    <span class="tool-badge">SQL</span>
+                  </div>
+                </div>
+
+                <!-- Skill Item 4 -->
+                <div class="skill-item">
+                  <div class="skill-header">
+                    <div class="skill-info">
+                      <i class="bi bi-tools skill-icon"></i>
+                      <span class="skill-name">Tools & Platform</span>
+                    </div>
+                    <span class="skill-percentage">78%</span>
+                  </div>
+                  <div class="skill-bar">
+                    <div class="skill-progress" data-progress="78">
+                      <div class="skill-glow"></div>
+                    </div>
+                  </div>
+                  <div class="skill-tools">
+                    <span class="tool-badge">Git</span>
+                    <span class="tool-badge">GitHub</span>
+                    <span class="tool-badge">Jupyter</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Soft Skills -->
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="glass-card">
+              <div class="card-header-custom">
+                <div class="card-icon">
+                  <i class="bi bi-lightbulb-fill"></i>
+                </div>
+                <h3>Soft Skills</h3>
+              </div>
+              <div class="card-body-custom">
+                <div class="soft-skills-grid">
+                  <div class="soft-skill-card">
+                    <div class="soft-skill-icon">
+                      <i class="bi bi-puzzle-fill"></i>
+                    </div>
+                    <h4>Problem Solving</h4>
+                    <p>Complex problem analysis and solving capabilities</p>
+                  </div>
+
+                  <div class="soft-skill-card">
+                    <div class="soft-skill-icon">
+                      <i class="bi bi-people-fill"></i>
+                    </div>
+                    <h4>Team Work</h4>
+                    <p>Effective collaboration in multidisciplinary teams</p>
+                  </div>
+
+                  <div class="soft-skill-card">
+                    <div class="soft-skill-icon">
+                      <i class="bi bi-clock-fill"></i>
+                    </div>
+                    <h4>Time Management</h4>
+                    <p>Good time and priority management</p>
+                  </div>
+
+                  <div class="soft-skill-card">
+                    <div class="soft-skill-icon">
+                      <i class="bi bi-arrow-repeat"></i>
+                    </div>
+                    <h4>Adaptability</h4>
+                    <p>Quick adaptation to new technologies</p>
+                  </div>
+
+                  <div class="soft-skill-card">
+                    <div class="soft-skill-icon">
+                      <i class="bi bi-chat-dots-fill"></i>
+                    </div>
+                    <h4>Communication</h4>
+                    <p>Effective verbal and written communication</p>
+                  </div>
+
+                  <div class="soft-skill-card">
+                    <div class="soft-skill-icon">
+                      <i class="bi bi-trophy-fill"></i>
+                    </div>
+                    <h4>Result Oriented</h4>
+                    <p>Focus on achieving quality results</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION dengan form modern -->
+    <section id="contact" class="section-padding bg-alternate">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag">Get in Touch</span>
+          <h2 class="section-title">
+            Contact <span class="gradient-text">Me</span>
+          </h2>
+          <p class="section-subtitle">Send your message or questions</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-8 mx-auto" data-aos="fade-up" data-aos-delay="100">
+            <div class="glass-card">
+              <div class="card-body-custom">
+                <form id="contactForm" class="contact-form">
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <div class="form-group">
+                        <label class="form-label">
+                          <i class="bi bi-person-fill"></i>
+                          Full Name
+                        </label>
+                        <input 
+                          type="text" 
+                          class="form-control-custom" 
+                          id="nama" 
+                          placeholder="Enter your name"
+                          required
+                        />
+                      </div>
+                    </div>
+                    
+                    <div class="col-md-6">
+                      <div class="form-group">
+                        <label class="form-label">
+                          <i class="bi bi-envelope-fill"></i>
+                          Email
+                        </label>
+                        <input 
+                          type="email" 
+                          class="form-control-custom" 
+                          id="email" 
+                          placeholder="email@example.com"
+                          required
+                        />
+                      </div>
+                    </div>
+                    
+                    <div class="col-12">
+                      <div class="form-group">
+                        <label class="form-label">
+                          <i class="bi bi-chat-left-text-fill"></i>
+                          Message
+                        </label>
+                        <textarea 
+                          class="form-control-custom" 
+                          id="Message" 
+                          rows="5"
+                          placeholder="Write your message here..."
+                          required
+                        ></textarea>
+                      </div>
+                    </div>
+                    
+                    <div class="col-12">
+                      <button type="submit" class="btn-submit">
+                        <span class="btn-text">
+                          <i class="bi bi-send-fill"></i>
+                          Send Message
+                        </span>
+                        <span class="btn-shimmer"></span>
+                      </button>
+                    </div>
+                  </div>
+                </form>
+                
+                <div id="formMessage" class="form-message"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER dengan wave effect -->
+  <footer class="footer">
+    <div class="footer-wave">
+      <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+      </svg>
+    </div>
+    
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <h3>Rafa Septania Eka Putri</h3>
+          <p>Information Systems Student UDINUS</p>
+        </div>
+        
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#education">Education</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </div>
+        
+        <div class="footer-social">
+          <a href="https://id.linkedin.com/in/rafa-septania-eka-putri-178485357" target="_blank" class="social-link">
+            <i class="bi bi-linkedin"></i>
+          </a>
+          <a href="https://github.com/snnieee" target="_blank" class="social-link">
+            <i class="bi bi-github"></i>
+          </a>
+          <a href="mailto:1122407254@mhs.dinus.ac.id" class="social-link">
+            <i class="bi bi-envelope-fill"></i>
+          </a>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2025 Rafa Septania Eka Putri. Student ID: 1122407254</p>
+        <p class="small">Made with <i class="bi bi-heart-fill text-danger"></i> for Midterm Exam - Basic Web Programming</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button dengan special animation -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to Top">
+    <i class="bi bi-arrow-up"></i>
+    <span class="circle-progress"></span>
+  </button>
+
+  <!-- Bootstrap Bundle JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- External Script -->
+  <script src="script.js"></script>
+</body>
+</html>
